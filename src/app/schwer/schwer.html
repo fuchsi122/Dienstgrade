@@ -1,0 +1,15 @@
+@for(src of anzeigen(); track $index){
+  @if($index == nummer){
+    <img [src]="src[1]" alt="Dienstgrad">
+    <p>{{$index+1}}. Gib den Dienstgrad ein: </p>
+    <input type="text" value="Dienstgrad" [(ngModel)]="eingabe" (keydown.enter)="ueberpruefen(src[2])">
+    <button (click)="ueberpruefen(src[2])">Überprüfen</button>
+
+    @if(falsch()){
+      <br>
+      <a id="falsch">{{src[2]}}</a>
+    }
+  }
+}
+<br>
+<p><b>Punkte</b>: {{punkte()}}/{{anzeigen().length}} (Fehler: {{anzeigen().length - punkte()}})</p>

@@ -1,0 +1,37 @@
+<header>
+  <h1>Dienstgrade</h1>
+</header>
+
+@if (!anzeigen) {
+  <p>Wähle deinen <b>Schwierigkeitsgrad</b>:</p>
+  <select [(ngModel)]="schwierigkeit">
+    <option>Leicht</option>
+    <option>Schwer</option>
+  </select>
+
+  <p>Wähle dein <b>Abzeichen</b>:</p>
+  <select [(ngModel)]="kategorie">
+    <option>Bronze</option>
+    <option>Silber</option>
+    <option>Gold</option>
+  </select>
+  <button (click)="auswaehlen()">Auswählen</button>
+
+  @if(fehleranzeigen()){
+    <p id="error">{{fehler()}}</p>
+  }
+
+} @else {
+  @if(schwierigkeit() == "Leicht" ){
+    <app-leicht></app-leicht>
+  } @else if(schwierigkeit() == "Schwer"){
+    <app-schwer></app-schwer>
+  }
+
+  <p></p>
+  <button (click)="zurueck()">Zurück</button>
+}
+
+<footer>
+  <p>©Nico Fuchs, FM 08.03.2026 (FF-Kilb)</p>
+</footer>

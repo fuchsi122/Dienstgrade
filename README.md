@@ -1,0 +1,23 @@
+# Dienstgrade:
+
+zum Üben der Dienstgrade, für den Wissenstest der Feuerwehrjugend NÖ. 
+
+## Kategorien:
+- Bronze (20 Dienstgrade)
+- Silber (28 Dienstgrade)
+- Gold (35 Dienstgrade)
+
+## Schwierigkeitsgrad: 
+- Einfach: Antwort kann angekreuzt werden
+- Schwer: Antwort muss selbstgeschrieben werden
+
+## CopyRight:
+- Nico Fuchs(FM), FF-Kilb
+
+## Quellen:
+- <a href="https://www.noe122.at/handbuch-feuerwehrjugend/hbfj_5-5.pdf">Dienstgrade</a>
+- <a href="https://www.noe122.at/fachinfos/feuerwehrjugend/wissenstest">Wissenstest der FJ NÖ</a>
+
+## Änderungen:
+- 07.03.2026: Projekt erstellt
+- 08.03.2026: Schwierigkeitsgrad Einfach, für alle 3 Abzeichen fertig
