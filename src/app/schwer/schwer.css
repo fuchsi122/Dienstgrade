@@ -11,3 +11,8 @@ button{
   color:red;
   font-weight:bold;
 }
+
+/*Design für Bilder der Dienstgrade*/
+img{
+  margin-left: 40px;
+}

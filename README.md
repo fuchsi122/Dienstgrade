@@ -21,3 +21,5 @@ zum Üben der Dienstgrade, für den Wissenstest der Feuerwehrjugend NÖ.
 ## Änderungen:
 - 07.03.2026: Projekt erstellt
 - 08.03.2026: Schwierigkeitsgrad Einfach, für alle 3 Abzeichen fertig
+- 09.03.2026 Schwierigkeitsgrad Einfach, Bilder angepasst, Punkte Anzeige verbessert, Probedurchgang
+

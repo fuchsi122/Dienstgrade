@@ -1,3 +1,4 @@
+<p></p>
 @for(src of anzeigen(); track $index){
   @if($index == nummer){
     <img [src]="src[1]" alt="Dienstgrad">
@@ -12,4 +13,7 @@
   }
 }
 <br>
-<p><b>Punkte</b>: {{punkte()}}/{{anzeigen().length}} (Fehler: {{anzeigen().length - punkte()}})</p>
+@if(nummer == anzeigen().length){
+  <h3>Ergebnis:</h3>
+  <p><b>Punkte</b>: {{punkte()}}/{{anzeigen().length}} (Fehler: {{anzeigen().length - punkte()}})</p>
+}

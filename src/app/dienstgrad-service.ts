@@ -93,7 +93,7 @@ export class DienstgradService {
     ["31", "/dienstgrade/gold/LBD.png", "Landesbranddirektor"],
     ["32", "/dienstgrade/gold/FARZT.png", "Feuerwehrarzt"],
     ["33", "/dienstgrade/gold/FJUR.png", "Feuerwehrjurist"],
-    ["34", "/dienstgrade/gold/FKUR.png", "Feuerwehrkurrat"],
+    ["34", "/dienstgrade/gold/FKUR.png", "Feuerwehrkurat"],
     ["35", "/dienstgrade/gold/FT.png", "Feuerwehrtechniker"]
   ]);
   readonly gold = this._gold.asReadonly();

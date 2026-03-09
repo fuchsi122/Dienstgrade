@@ -49,10 +49,10 @@ export class Schwer {
       this.nummer++
       this.keinPunkt = false;
       this.falsch.set(false);
+      this.eingabe.set("");
     } else {
       this.falsch.set(true)
       this.keinPunkt = true;
     }
-    this.eingabe.set("");
   }
 }
