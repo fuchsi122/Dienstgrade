@@ -1,0 +1,18 @@
+/* Design für den Button*/
+button{
+  background-color: #ffa73f;
+  color: black;
+  border: 2px solid black;
+  margin: 10px;
+}
+
+/*Design für den Error, wenn keine Kategorie/Abzeichen ausgewählt ist*/
+#falsch{
+  color:red;
+  font-weight:bold;
+}
+
+/*Design für Bilder der Dienstgrade*/
+img{
+  margin-left: 40px;
+}

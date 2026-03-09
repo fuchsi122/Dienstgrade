@@ -1,1 +1,40 @@
-<p>Noch nicht implementiert!</p>
+<p></p>
+@for (dienstgrad of anzeigen(); track $index) {
+  @if (nummer == $index) {
+    <img [src]="dienstgrad[1]" alt="Dienstgrad">
+
+    <p>{{ $index + 1 }}. Wähle die Bezeichnung zu diesem Dienstgrad: </p>
+    @if (random == 0) {
+      <select [(ngModel)]="antwort">
+        <option>{{ dienstgrad[2] }}</option>
+        <option>{{ option()[0] }}</option>
+        <option>{{ option()[1] }}</option>
+      </select>
+    } @else if (random == 1) {
+      <select [(ngModel)]="antwort">
+        <option>{{ option()[0] }}</option>
+        <option>{{ dienstgrad[2] }}</option>
+        <option>{{ option()[1] }}</option>
+      </select>
+    } @else {
+      <select [(ngModel)]="antwort">
+        <option>{{ option()[0] }}</option>
+        <option>{{ option()[1] }}</option>
+        <option>{{ dienstgrad[2] }}</option>
+      </select>
+    }
+
+    <button (click)="ueberpruefen(dienstgrad[2], $index)">Überprüfen</button>
+
+    @if (falsch) {
+      <br>
+      <a id="falsch">{{ dienstgrad[2] }}</a>
+    }
+  }
+}
+<br>
+
+@if (nummer == dienstService.getListForKategories().length) {
+  <h3>Ergebnis:</h3>
+  <p><b>Punkte</b>: {{ punkte() }}/{{ anzeigen().length }} (Fehler: {{ anzeigen().length - punkte() }})</p>
+}
