@@ -78,4 +78,12 @@ export class Leicht {
       this.keinPunkt = true;
     }
   }
+
+  // Speichert das Ergebnis angezeigt werden soll
+  ende = false;
+  // Beendet Fragen und zeigt direkt Punkte an
+  beenden(){
+    this.ende = true;
+    this.nummer = this.anzeigen().length;
+  }
 }

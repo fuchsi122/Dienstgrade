@@ -26,6 +26,8 @@
 
     <button (click)="ueberpruefen(dienstgrad[2], $index)">Überprüfen</button>
 
+    <button (click)="beenden()">Beenden</button>
+
     @if (falsch) {
       <br>
       <a id="falsch">{{ dienstgrad[2] }}</a>
@@ -34,7 +36,7 @@
 }
 <br>
 
-@if (nummer == dienstService.getListForKategories().length) {
+@if (nummer == dienstService.getListForKategories().length || ende) {
   <h3>Ergebnis:</h3>
   <p><b>Punkte</b>: {{ punkte() }}/{{ anzeigen().length }} (Fehler: {{ anzeigen().length - punkte() }})</p>
 }

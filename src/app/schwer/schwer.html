@@ -6,6 +6,8 @@
     <input type="text" value="Dienstgrad" [(ngModel)]="eingabe" (keydown.enter)="ueberpruefen(src[2])">
     <button (click)="ueberpruefen(src[2])">Überprüfen</button>
 
+    <button (click)="beenden()">Beenden</button>
+
     @if(falsch()){
       <br>
       <a id="falsch">{{src[2]}}</a>
@@ -13,7 +15,7 @@
   }
 }
 <br>
-@if(nummer == anzeigen().length){
+@if(nummer == anzeigen().length || ende){
   <h3>Ergebnis:</h3>
   <p><b>Punkte</b>: {{punkte()}}/{{anzeigen().length}} (Fehler: {{anzeigen().length - punkte()}})</p>
 }

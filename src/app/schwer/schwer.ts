@@ -55,4 +55,12 @@ export class Schwer {
       this.keinPunkt = true;
     }
   }
+
+  // Speichert das Ende angezeigt werden soll
+  ende = false
+  // Beendet Fragen und zeigt direkt Punkte an
+  beenden(){
+    this.nummer = this.anzeigen().length +1;
+    this.ende = true;
+  }
 }
