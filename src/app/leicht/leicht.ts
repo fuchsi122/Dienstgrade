@@ -72,7 +72,8 @@ export class Leicht {
       this.falsch = false;
       this.keinPunkt = false
       this.random = Math.floor(Math.random() * 3);
-      this.getRandomAntwort(this.anzeigen()[ind][2]);
+      this.antwort.set("")
+      this.getRandomAntwort(this.anzeigen()[this.nummer][2]);
     } else{
       this.falsch = true;
       this.keinPunkt = true;

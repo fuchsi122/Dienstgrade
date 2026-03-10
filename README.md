@@ -23,3 +23,4 @@ zum Üben der Dienstgrade, für den Wissenstest der Feuerwehrjugend NÖ.
 - 08.03.2026: Schwierigkeitsgrad Schwer, für alle 3 Abzeichen fertig
 - 09.03.2026: Schwierigkeitsgrad Schwer, Bilder angepasst, Punkte Anzeige verbessert, Probedurchgang
 - 09.03.2026: Schwierigkeitsgrad Einfach fertig, außer doppelte Antwortmöglichkeiten
+- 10.03.2026: Schwierigkeitsgrad Einfach fertig, keine doppelten Werte mehr als Antwortmöglichkeit, Antwortfeld nach Überprüfen wieder leer
