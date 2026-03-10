@@ -10,6 +10,7 @@ import {FormsModule} from '@angular/forms';
   templateUrl: './leicht.html',
   styleUrl: './leicht.css',
 })
+
 export class Leicht {
   // Service
   dienstService = inject(DienstgradService);
@@ -62,7 +63,7 @@ export class Leicht {
   keinPunkt = false;
 
   // Überprüft, die eingegebenen Antwort, ob sie richtig ist
-  ueberpruefen(loesung:string, ind:number){
+  ueberpruefen(loesung:string){
     if(loesung == this.antwort()){
       if(!this.keinPunkt){
         this.punkte.set(this.punkte()+1)

@@ -10,6 +10,7 @@ import {FormsModule} from '@angular/forms';
   templateUrl: './schwer.html',
   styleUrl: './schwer.css',
 })
+
 export class Schwer {
   // Service
   dienstService = inject(DienstgradService);
